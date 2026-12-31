@@ -1,91 +1,172 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffe4ef">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Khushi 💗</title>
 <style>
-:root{--pink:#f05b91;--rose:#b93d70;--ink:#74314f;--paper:#fffafd}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font-family:Georgia,serif;background:linear-gradient(145deg,#ffe1ec,#fff8fb 48%,#ffd9e8);min-height:100vh;overflow-x:hidden}
-button{font:600 15px Arial,sans-serif;border:0;border-radius:999px;padding:14px 22px;color:white;background:linear-gradient(135deg,#ff83ac,#e84e83);box-shadow:0 9px 25px #dc5b8a38;cursor:pointer}
-button:active{transform:scale(.98)}
-.wrap{width:min(900px,100%);margin:auto;padding:24px 16px 60px}
-.hero,.panel{background:#ffffffd9;border:1px solid #fff;border-radius:28px;box-shadow:0 18px 55px #a9476d18}
-.hero{text-align:center;padding:56px 22px 44px;margin:24px auto;max-width:680px;position:relative;overflow:hidden}
-.kicker{font:700 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#ce5b85}
-h1{font-size:clamp(54px,12vw,88px);font-weight:normal;line-height:.95;margin:20px 0 12px;color:#c43d73}
-.sub{font:15px Arial,sans-serif;color:#9d6680;line-height:1.7}
-.bigheart{font-size:44px;animation:beat 1.4s infinite;display:inline-block}
-.panel{padding:28px 22px;margin:20px auto;max-width:760px;text-align:center}
-h2{font-size:clamp(27px,6vw,38px);font-weight:normal;color:#bd3e72;margin:8px 0 18px}
-p{font-size:18px;line-height:1.75}
-.hidden{display:none}.show{display:block;animation:rise .65s ease}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px;margin-top:20px}
-figure{margin:0;background:#fff0f5;padding:9px;border-radius:17px;box-shadow:0 5px 18px #b94e7512}
-figure img{width:100%;height:300px;object-fit:cover;border-radius:12px;display:block}
-figcaption{font:13px Arial,sans-serif;color:#98546f;padding:10px 3px 4px}
-video{width:100%;max-height:520px;border-radius:16px;background:#24131c;margin-top:12px}
-.note{background:#fff0f5;border-radius:20px;padding:20px;text-align:left;margin:18px auto;max-width:600px}
-.note p{margin:0}
-.nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
-.footer{text-align:center;font:12px Arial,sans-serif;color:#a86b85;padding:24px}
-.float{position:fixed;bottom:-30px;z-index:0;pointer-events:none;color:#f078a1;opacity:.55;animation:up linear infinite}
-@keyframes beat{50%{transform:scale(1.18)}}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:Georgia,serif;
+color:#74314f;
+background:linear-gradient(135deg,#ffe0eb,#fff8fb,#ffd5e5);
+overflow-x:hidden;
+}
+.wrap{max-width:850px;margin:auto;padding:25px 15px 50px}
+.card{
+background:#ffffffed;
+border-radius:25px;
+padding:30px 22px;
+margin:22px auto;
+text-align:center;
+box-shadow:0 10px 35px #b93d7020;
+}
+.hero{padding:65px 20px}
+.kicker{font:12px Arial;letter-spacing:3px;text-transform:uppercase;color:#ce5b85}
+h1{font-size:clamp(48px,12vw,85px);font-weight:normal;color:#c43d73;margin:20px 0}
+h2{font-size:clamp(27px,7vw,38px);font-weight:normal;color:#bd3e72}
+p{font-size:18px;line-height:1.8}
+.heart{font-size:48px;animation:beat 1s infinite}
+button{
+border:0;border-radius:30px;padding:14px 23px;margin:8px;
+background:linear-gradient(135deg,#ff82aa,#e84e83);
+color:white;font-size:15px;font-weight:bold;cursor:pointer;
+}
+.hidden{display:none}
+.show{display:block;animation:appear .7s ease}
+.note{background:#fff0f5;border-radius:18px;padding:20px;margin:20px auto;text-align:left}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px;margin-top:20px}
+figure{margin:0;background:#fff0f5;padding:9px;border-radius:15px}
+figure img{width:100%;height:260px;object-fit:cover;border-radius:10px}
+figcaption{padding:10px;font-size:14px}
+video{width:100%;max-height:450px;border-radius:15px;margin-top:15px}
+.yes{background:linear-gradient(135deg,#f35c9b,#bd3272)}
+.no{background:#999}
+.footer{text-align:center;padding:25px;font:13px Arial;color:#a86b85}
+@keyframes beat{50%{transform:scale(1.2)}}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<section class="hero">
+
+<section class="card hero">
 <div class="kicker">A little page made just for you</div>
-<div class="bigheart">♡</div>
+<div class="heart">💗</div>
 <h1>Khushi</h1>
-<div class="sub">A small surprise, with lots of love tucked inside. 🌷</div>
-<div class="nav"><button onclick="showSection('letter')">Start the surprise 💌</button></div>
+<p>A small surprise, with lots of love tucked inside. 🌷</p>
+<button onclick="show('letter')">Start Your Surprise 💌</button>
 </section>
 
-<section id="letter" class="panel hidden">
+<section id="letter" class="card hidden">
 <div class="kicker">A note from my heart</div>
 <h2>Dear Khushi 💗</h2>
-<div class="note"><p>I may not always find the perfect words, but I hope you always remember how much you mean to me. Thank you for the smiles, the little moments, and the memories we keep making. I hope this page makes you smile today, just like you make my days brighter. ❤️</p></div>
-<button onclick="showSection('memories')">Next surprise →</button>
+<div class="note">
+<p>I don't know where to start because there is so much I want to tell you.</p>
+<p>You are one of the most special people in my life. Your smile, your talks, your silly moments and the happiness you bring mean more to me than words can explain.</p>
+<p>Sometimes even an ordinary day becomes beautiful because of you. I may not always express my feelings properly, but please never doubt that you matter to me.</p>
+<p>I want to keep making beautiful memories with you, sharing laughter, supporting each other and being there through good and difficult days. ❤️</p>
+</div>
+<button onclick="show('sorry')">There's Something More →</button>
 </section>
 
-<section id="memories" class="panel hidden">
-<div class="kicker">Little moments, lovely memories</div>
-<h2>Our Memory Gallery 📸</h2>
-<p>Every picture holds a moment worth keeping.</p>
+<section id="sorry" class="card hidden">
+<div class="kicker">Something I want to say</div>
+<h2>I'm Truly Sorry 🥺</h2>
+<div class="note">
+<p>I'm sorry for every time my words hurt you, for the moments I didn't understand you, and for the times I could have handled things better.</p>
+<p>I'm sorry for my mistakes, misunderstandings and every moment I made you feel sad.</p>
+<p>I know saying sorry is easy, but I want my actions to show that I mean it. I want to learn, understand you better and become a better person.</p>
+<p>I don't expect everything to become perfect instantly. I just want us to communicate, understand each other and keep growing.</p>
+<p>Your feelings matter. Your happiness matters. And you deserve love, honesty and respect. ❤️</p>
+</div>
+<button onclick="show('memories')">Our Memories 📸 →</button>
+</section>
+
+<section id="memories" class="card hidden">
+<div class="kicker">Little moments, big feelings</div>
+<h2>Our Beautiful Memories 🌷</h2>
+<p>Every picture has a little story, and every memory means something special.</p>
 <div class="gallery">
-<figure><img src="khushi-rose.jpg" alt="Khushi holding a rose"><figcaption>A rose for you 🌹</figcaption></figure>
-<figure><img src="video-call-memory.jpg" alt="A video call memory"><figcaption>A little video-call memory 💞</figcaption></figure>
-<figure><img src="rose-garden.jpg" alt="Khushi with a flower"><figcaption>Flower-filled memories 🌸</figcaption></figure>
+<figure>
+<img src="khushi-rose.jpg" alt="Rose memory">
+<figcaption>A rose for you 🌹</figcaption>
+</figure>
+<figure>
+<img src="video-call-memory.jpg" alt="Video call memory">
+<figcaption>Our little video-call memories 💞</figcaption>
+</figure>
+<figure>
+<img src="rose-garden.jpg" alt="Flower memory">
+<figcaption>A beautiful memory 🌸</figcaption>
+</figure>
 </div>
-<div class="nav"><button onclick="showSection('video')">One more memory →</button></div>
+<button onclick="show('video')">One More Surprise →</button>
 </section>
 
-<section id="video" class="panel hidden">
-<div class="kicker">Press play</div>
-<h2>A little video memory 🎞️</h2>
-<p>Keep this moment close.</p>
-<video controls playsinline preload="metadata" src="our-video.mp4"></video>
-<div class="nav"><button onclick="showSection('final')">Open the final surprise ✨</button></div>
+<section id="video" class="card hidden">
+<div class="kicker">A moment to remember</div>
+<h2>Just For You 🎞️</h2>
+<p>Some memories deserve to be watched again and again.</p>
+<video controls playsinline preload="metadata">
+<source src="our-video.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+<button onclick="show('proposal')">The Final Surprise ✨</button>
 </section>
 
-<section id="final" class="panel hidden">
-<div class="bigheart">💗</div>
-<h2>Just one thing, Khushi…</h2>
-<p>Thank you for being part of my story. Here's to more laughter, more memories, and many more little reasons to smile.</p>
-<p style="color:#c43d73;font-size:24px">You are special. Always remember that. ❤️</p>
-<div class="nav"><button onclick="window.scrollTo({top:0,behavior:'smooth'})">Read it again ↺</button></div>
+<section id="proposal" class="card hidden">
+<div class="heart">💗</div>
+<div class="kicker">One question from my heart</div>
+<h2>Khushi,</h2>
+<p>After all these little moments, memories, smiles and everything we've shared, there is just one question I want to ask you.</p>
+<h1 style="font-size:clamp(35px,9vw,58px)">Will you marry me? 💍</h1>
+<p>Someday in the future, when we're both ready, I'd love to build a beautiful life filled with love, laughter and memories with you.</p>
+<p>So, what's your answer? 🥺❤️</p>
+<button class="yes" onclick="show('yes')">YES! 💗</button>
+<button class="no" onclick="show('no')">NO</button>
 </section>
-<div class="footer">Made with care, just for Khushi ♡</div>
+
+<section id="yes" class="card hidden">
+<div class="heart">💍💗</div>
+<h1 style="font-size:55px">YAY!!!</h1>
+<h2>You Said YES! 🥹❤️</h2>
+<div class="note">
+<p>Khushi, this is such a beautiful answer!</p>
+<p>I hope we keep creating wonderful memories, supporting each other, laughing together and making every little moment count.</p>
+<p>I don't know what the future holds, but I hope it brings us many beautiful chapters.</p>
+<p>Thank you for making this little surprise so special. You are precious. Always remember that. ❤️</p>
 </div>
+<h2>Here's to our beautiful future! 🌷</h2>
+<div class="heart">♡</div>
+</section>
+
+<section id="no" class="card hidden">
+<div class="heart">💗</div>
+<h2>It's Okay, Khushi ❤️</h2>
+<p>Thank you for being honest. Your feelings and your answer matter, and I respect them.</p>
+<p>No pressure, no expectations. I still hope this little surprise brought a smile to your face.</p>
+</section>
+
+<div class="footer">Made with love and care, just for Khushi 💗</div>
+</div>
+
 <script>
-function showSection(id){
- const el=document.getElementById(id);el.classList.remove('hidden');el.classList.add('show');
- setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),80);
+function show(id){
+document.querySelectorAll('.card[id]').forEach(section=>{
+section.classList.add('hidden');
+section.classList.remove('show');
+});
+const section=document.getElementById(id);
+section.classList.remove('hidden');
+section.classList.add('show');
+setTimeout(()=>{
+section.scrollIntoView({behavior:'smooth',block:'center'});
+},100);
 }
-for(let i=0;i<17;i++){let h=document.createElement('span');h.className='float';h.textContent=['♡','♥','✧'][i%3];h.style.left=Math.random()*100+'vw';h.style.animationDuration=(9+Math.random()*11)+'s';h.style.animationDelay=(-Math.random()*18)+'s';h.style.fontSize=(14+Math.random()*22)+'px';document.body.appendChild(h)}
 </script>
-</body></html>
+</body>
+</html>
